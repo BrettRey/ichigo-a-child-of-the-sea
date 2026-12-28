@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang=en>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>The Swallow House</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;touch-action:none}
+body{margin:0;background:#142831;color:#ffebbf;display:grid;place-items:center;height:100dvh}
+main{position:relative;width:min(100vw,177.7778dvh);overflow:hidden}
+canvas{display:block;width:100%}
+#watercolour{position:absolute;inset:0;pointer-events:none}
+#game{position:relative}
+nav{position:absolute;right:1%;bottom:2%;display:flex;gap:5px}
+button{font:16px Georgia;color:inherit;background:#142831b0;border:1px solid #ffeac769;border-radius:50%;width:44px;height:44px;cursor:pointer}
+button[aria-pressed=true],button:hover{background:#a03a24}
+#start{position:absolute;inset:0;margin:auto;width:clamp(54px,6vw,90px);height:auto;aspect-ratio:1;background:#a03a24;border:3px double #ffebbf;font-size:24px}
+#notice{position:absolute;top:4%;width:100%;text-align:center;font:clamp(12px,1.6vw,23px) Georgia;text-shadow:0 1px 5px #000;background:#142831bf;padding:8px;pointer-events:none}
+[hidden]{display:none}
+</style>
+<main>
+<canvas id=watercolour width=1600 height=900 hidden aria-hidden=true></canvas>
+<canvas id=game width="1600" height="900" aria-label="Run left or right. Press down on a slope to push off. Space or tap the child to ride or leap off, or call for a lift at the net or in the basket. H goes directly to the second harbour. Speak to the woman across the water to visit the inlet, or press V. There, tap things or use Space to speak and use Up or Down on stairs. Walk with arrows or WASD, or touch a destination. Space or tap the child to play in the sand, lift a shell or offer it at the steps. B digs even beside shells. Tap a pile or dig three times to build a castle. With a shell, tap the child or press Space to speak. In the water tap or press Space in rhythm to swim."></canvas>
+<button id=start aria-label="Begin">▶</button>
+<div id="notice">Contains a tsunami and separation from family</div>
+<nav>
+
+<button id=cc aria-label="Speech captions" aria-pressed="false">Cc</button>
+<button id=pause aria-label="Pause or resume" hidden>Ⅱ</button>
+<button id=restart aria-label="Restart" hidden>↺</button>
+</nav>
+</main>
+<script src="art/shore-texture.js"></script>
+<script src="art/reach-texture.js"></script>
+<script src="art/gale-texture.js"></script>
+<script src="art/after-texture.js"></script>
+<script src="woodblock.js"></script>
+<script src="storm.js"></script>
+<script src="village.js"></script>
+<script src="inlet-art.js"></script>
+<script src="inlet.js"></script>
+<script src="shore.js"></script>
+</html>

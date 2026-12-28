@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang=en>
+<meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>The Rope Ferry</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;touch-action:none}
+body{margin:0;background:#142831;color:#ffebbf;display:grid;place-items:center;height:100dvh}
+main{position:relative;width:min(100vw,177.7778dvh);overflow:hidden}
+canvas{display:block;width:100%}
+#watercolour{position:absolute;inset:0;pointer-events:none}
+#game{position:relative}
+nav{position:absolute;right:1%;bottom:2%;display:flex;gap:5px}
+button{font:16px Georgia;color:inherit;background:#142831b0;border:1px solid #ffeac769;border-radius:50%;width:44px;height:44px;cursor:pointer}
+button[aria-pressed=true],button:hover{background:#a03a24}
+#start{position:absolute;inset:0;margin:auto;width:clamp(54px,6vw,90px);height:auto;aspect-ratio:1;background:#a03a24;border:3px double #ffebbf;font-size:24px}
+[hidden]{display:none}
+</style>
+<main>
+<canvas id=watercolour width=1600 height=900 hidden aria-hidden=true></canvas>
+<canvas id=game width="1600" height="900" aria-label="The Rope Ferry. Hold and release Space or touch the water to pull. When the two calls appear, hold to listen and release to call."></canvas>
+<button id=start aria-label="Begin">▷</button>
+<nav>
+<button id=cc aria-label="Speech captions" aria-pressed="false">Cc</button>
+<button id=pause aria-label="Pause or resume" hidden>Ⅱ</button>
+<button id=restart aria-label="Restart" hidden>↺</button>
+</nav>
+</main>
+<script src="art/reach-texture.js"></script>
+<script src="woodblock.js"></script>
+<script src="ferry.js"></script>
+</html>
